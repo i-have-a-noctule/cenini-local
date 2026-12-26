@@ -1,0 +1,6177 @@
+[
+ {
+  "provider": "fal",
+  "model_id": "alibaba/qwen-image-3/edit",
+  "display_name": "Qwen Image 3 Image Editing",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 3,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 3,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.04,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "alibaba/qwen-image-3/text-to-image",
+  "display_name": "Qwen Image 3 Text to Image",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.04,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "blackforestlabs/flux-3/edit-image",
+  "display_name": "Flux 3 Image",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 10,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.048,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "768",
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "resolution"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [
+    "768sq",
+    "1k",
+    "1.5k",
+    "2k",
+    "4k"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "blackforestlabs/flux-3/klein/edit-image",
+  "display_name": "FLUX.3 Klein Image Editing",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 10,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.009,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "768",
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "resolution"
+   ],
+   "aspect_ratios": [],
+   "tiers": [
+    "768sq",
+    "1k",
+    "1.5k",
+    "2k",
+    "4k"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "blackforestlabs/flux-3/klein/text-to-image",
+  "display_name": "FLUX.3 Klein",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.009,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "768",
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "resolution"
+   ],
+   "aspect_ratios": [],
+   "tiers": [
+    "768sq",
+    "1k",
+    "1.5k",
+    "2k",
+    "4k"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "blackforestlabs/flux-3/text-to-image",
+  "display_name": "Flux 3 Image",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.048,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "768",
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "resolution"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [
+    "768sq",
+    "1k",
+    "1.5k",
+    "2k",
+    "4k"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "bytedance/seedream/v5/flash/edit",
+  "display_name": "Seedream",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 10,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.027,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 4096,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.0625,
+     16
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "bytedance/seedream/v5/flash/text-to-image",
+  "display_name": "Seedream",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.027,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 4096,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.0625,
+     16
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "bytedance/seedream/v5/lite/edit",
+  "display_name": "Seedream",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 10,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.035,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 4096,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.0625,
+     16
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "bytedance/seedream/v5/lite/text-to-image",
+  "display_name": "Seedream",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.035,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 4096,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.0625,
+     16
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "bytedance/seedream/v5/pro/edit",
+  "display_name": "Seedream 5.0 Pro Image Editing",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 10,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.0675,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 4096,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.0625,
+     16
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "bytedance/seedream/v5/pro/text-to-image",
+  "display_name": "Seedream 5.0 Pro Text to Image",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.0675,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 4096,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.0625,
+     16
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/bytedance/seedream/v4.5/edit",
+  "display_name": "Bytedance Seedream V4.5 Edit",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 10,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.04,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 4096,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.0625,
+     16
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/bytedance/seedream/v4.5/text-to-image",
+  "display_name": "Bytedance Seedream V4.5 Text To Image",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.04,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 4096,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.0625,
+     16
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/bytedance/seedream/v4/edit",
+  "display_name": "Bytedance Seedream V4 Edit",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 10,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.03,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 4096,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.0625,
+     16
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/bytedance/seedream/v4/text-to-image",
+  "display_name": "Bytedance Seedream V4 Text To Image",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.03,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 4096,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.0625,
+     16
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-2",
+  "display_name": "FLUX 2",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.012,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "steps",
+   "steps": [
+    8,
+    28,
+    50
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-2-flex",
+  "display_name": "Flux 2 Flex",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.05,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 2880,
+    "multiple_of": 16,
+    "max_area": 4194304
+   }
+  },
+  "quality_knobs": {
+   "knob": "steps",
+   "steps": [
+    8,
+    28,
+    50
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-2-flex/edit",
+  "display_name": "Flux 2 Flex",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 10,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.05,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 2880,
+    "multiple_of": 16,
+    "max_area": 4194304
+   }
+  },
+  "quality_knobs": {
+   "knob": "steps",
+   "steps": [
+    8,
+    28,
+    50
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-2-max",
+  "display_name": "Flux 2 Max",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.07,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 2880,
+    "multiple_of": 16,
+    "max_area": 4194304
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-2-max/edit",
+  "display_name": "Flux 2 Max",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 8,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 8,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.07,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 2880,
+    "multiple_of": 16,
+    "max_area": 4194304
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-2-pro",
+  "display_name": "Flux 2 Pro",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.03,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 2880,
+    "multiple_of": 16,
+    "max_area": 4194304
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-2-pro/edit",
+  "display_name": "FLUX 2 Pro Edit",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 8,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 8,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.03,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 2880,
+    "multiple_of": 16,
+    "max_area": 4194304
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-2/edit",
+  "display_name": "FLUX 2 Edit",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 4,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 4,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.012,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "steps",
+   "steps": [
+    8,
+    28,
+    50
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-2/flash",
+  "display_name": "FLUX 2 Flash",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.005,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-2/flash/edit",
+  "display_name": "FLUX 2 Flash Edit",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 4,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 4,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.005,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-2/klein/4b",
+  "display_name": "FLUX.2 [klein] 4B",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.005,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 2880,
+    "multiple_of": 16,
+    "max_area": 4194304
+   }
+  },
+  "quality_knobs": {
+   "knob": "steps",
+   "steps": [
+    4,
+    4,
+    8
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-2/klein/4b/edit",
+  "display_name": "FLUX.2 [klein] 4B",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 4,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 4,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.01,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 2880,
+    "multiple_of": 16,
+    "max_area": 4194304
+   }
+  },
+  "quality_knobs": {
+   "knob": "steps",
+   "steps": [
+    4,
+    4,
+    8
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-2/klein/9b",
+  "display_name": "FLUX.2 [klein] 9B",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.006,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 2880,
+    "multiple_of": 16,
+    "max_area": 4194304
+   }
+  },
+  "quality_knobs": {
+   "knob": "steps",
+   "steps": [
+    4,
+    4,
+    8
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-2/klein/9b/edit",
+  "display_name": "FLUX.2 [klein] 9B",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 4,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 4,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.011,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 2880,
+    "multiple_of": 16,
+    "max_area": 4194304
+   }
+  },
+  "quality_knobs": {
+   "knob": "steps",
+   "steps": [
+    4,
+    4,
+    8
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-2/turbo",
+  "display_name": "FLUX 2 Turbo",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.008,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-2/turbo/edit",
+  "display_name": "FLUX 2 Turbo Edit",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 4,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 4,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.008,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-kontext/dev",
+  "display_name": "FLUX.1 Kontext [dev]",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_url",
+    "role": "content",
+    "max": 1,
+    "required": true,
+    "accepts_list": false
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.025,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9",
+   "9:21"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9",
+    "9:21"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-pro/kontext",
+  "display_name": "FLUX.1 Kontext [pro]",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_url",
+    "role": "content",
+    "max": 1,
+    "required": true,
+    "accepts_list": false
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.04,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9",
+   "9:21"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9",
+    "9:21"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-pro/kontext/max",
+  "display_name": "FLUX.1 Kontext [max]",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_url",
+    "role": "content",
+    "max": 1,
+    "required": true,
+    "accepts_list": false
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.08,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9",
+   "9:21"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9",
+    "9:21"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-pro/kontext/max/multi",
+  "display_name": "FLUX.1 Kontext [max]",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": null,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.08,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9",
+   "9:21"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9",
+    "9:21"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-pro/kontext/max/text-to-image",
+  "display_name": "FLUX.1 Kontext [max]",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.08,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9",
+   "9:21"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9",
+    "9:21"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-pro/kontext/multi",
+  "display_name": "FLUX.1 Kontext [pro]",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": null,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.04,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9",
+   "9:21"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9",
+    "9:21"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-pro/kontext/text-to-image",
+  "display_name": "FLUX.1 Kontext [pro]",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.04,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9",
+   "9:21"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9",
+    "9:21"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-pro/v1.1",
+  "display_name": "FLUX1.1 [pro]",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.04,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux-pro/v1.1-ultra",
+  "display_name": "FLUX1.1 [pro] ultra",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "image_url",
+    "role": "content",
+    "max": 1,
+    "required": false,
+    "accepts_list": false
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.06,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9",
+   "9:21"
+  ],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9",
+    "9:21"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux/dev",
+  "display_name": "FLUX.1 [dev]",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.025,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "steps",
+   "steps": [
+    8,
+    28,
+    50
+   ],
+   "guidance": [
+    1.5,
+    10
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux/dev/image-to-image",
+  "display_name": "FLUX.1 [dev]",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_url",
+    "role": "content",
+    "max": 1,
+    "required": true,
+    "accepts_list": false
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.03,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "steps",
+   "steps": [
+    8,
+    28,
+    50
+   ],
+   "guidance": [
+    1.5,
+    10
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/flux/schnell",
+  "display_name": "FLUX.1 [schnell]",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.003,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/gpt-image-1-mini",
+  "display_name": "GPT Image 1 Mini",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": true,
+  "background_param": "background",
+  "max_images_per_call": 4,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.011,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "1K",
+   "1.5K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 1024,
+    "max_side": 1536,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.6666666666666666,
+     1.5
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/gpt-image-1-mini/edit",
+  "display_name": "GPT Image 1 Mini",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 16,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": true,
+  "background_param": "background",
+  "max_images_per_call": 4,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.011,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "1K",
+   "1.5K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 1024,
+    "max_side": 1536,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.6666666666666666,
+     1.5
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/gpt-image-1.5",
+  "display_name": "GPT-Image 1.5",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": true,
+  "background_param": "background",
+  "max_images_per_call": 4,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.034,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "1K",
+   "1.5K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 1024,
+    "max_side": 1536,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.6666666666666666,
+     1.5
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/gpt-image-1.5/edit",
+  "display_name": "GPT-Image 1.5",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 16,
+    "required": true,
+    "accepts_list": true
+   },
+   {
+    "name": "mask_image_url",
+    "role": "mask",
+    "max": 1,
+    "required": false,
+    "accepts_list": false
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": true,
+  "background_param": "background",
+  "max_images_per_call": 4,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.034,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "1K",
+   "1.5K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 1024,
+    "max_side": 1536,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.6666666666666666,
+     1.5
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/gpt-image-1/edit-image",
+  "display_name": "gpt-image-1",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 16,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": true,
+  "background_param": "background",
+  "max_images_per_call": 4,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.042,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "1K",
+   "1.5K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 1024,
+    "max_side": 1536,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.6666666666666666,
+     1.5
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/gpt-image-1/text-to-image",
+  "display_name": "gpt-image-1",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": true,
+  "background_param": "background",
+  "max_images_per_call": 4,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.042,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "1K",
+   "1.5K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 1024,
+    "max_side": 1536,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.6666666666666666,
+     1.5
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/ideogram/character",
+  "display_name": "Ideogram V3 Character",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "reference_image_urls",
+    "role": "character",
+    "max": 1,
+    "required": true,
+    "accepts_list": true
+   },
+   {
+    "name": "image_urls",
+    "role": "style",
+    "max": null,
+    "required": false,
+    "accepts_list": true
+   },
+   {
+    "name": "reference_mask_urls",
+    "role": "mask",
+    "max": null,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 8,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.15,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  },
+  "prompt_enhance": {
+   "param": "magic_prompt",
+   "off_value": "off"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/ideogram/v3",
+  "display_name": "Ideogram Text to Image",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "style",
+    "max": null,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 8,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.06,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  },
+  "prompt_enhance": {
+   "param": "magic_prompt",
+   "off_value": "off"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/ideogram/v3/edit",
+  "display_name": "Ideogram V3 Edit",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "style",
+    "max": null,
+    "required": false,
+    "accepts_list": true
+   },
+   {
+    "name": "image_url",
+    "role": "content",
+    "max": 1,
+    "required": true,
+    "accepts_list": false
+   },
+   {
+    "name": "mask_url",
+    "role": "mask",
+    "max": 1,
+    "required": true,
+    "accepts_list": false
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 8,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.06,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  },
+  "prompt_enhance": {
+   "param": "magic_prompt",
+   "off_value": "off"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/ideogram/v3/generate-transparent",
+  "display_name": "Ideogram Transparent",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [],
+  "transparency": true,
+  "max_images_per_call": 8,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.06,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  },
+  "prompt_enhance": {
+   "param": "magic_prompt",
+   "off_value": "off"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/ideogram/v3/remix",
+  "display_name": "Ideogram",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "style",
+    "max": null,
+    "required": false,
+    "accepts_list": true
+   },
+   {
+    "name": "image_url",
+    "role": "content",
+    "max": 1,
+    "required": true,
+    "accepts_list": false
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 8,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.06,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  },
+  "prompt_enhance": {
+   "param": "magic_prompt",
+   "off_value": "off"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/nano-banana",
+  "display_name": "Nano Banana",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.0398,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K"
+  ],
+  "size_spec": {
+   "modes": [
+    "resolution"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "1K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/nano-banana-2",
+  "display_name": "Nano Banana 2",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.08,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "512",
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "resolution"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "0.5K",
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/nano-banana-2/edit",
+  "display_name": "Nano Banana 2",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 14,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.08,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "512",
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "resolution"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "0.5K",
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/nano-banana-pro",
+  "display_name": "Nano Banana Pro",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.15,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "resolution"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/nano-banana-pro/edit",
+  "display_name": "Nano Banana Pro",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 14,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.15,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "resolution"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/nano-banana/edit",
+  "display_name": "Nano Banana",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": null,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.0398,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K"
+  ],
+  "size_spec": {
+   "modes": [
+    "resolution"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "1K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/qwen-image",
+  "display_name": "Qwen Image",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.02,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/qwen-image-2512",
+  "display_name": "Qwen Image 2512",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.02,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/qwen-image-edit-2511",
+  "display_name": "Qwen Image Edit 2511",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 3,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 3,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.03,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/qwen-image-edit-plus",
+  "display_name": "Qwen Image Edit Plus",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 3,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 3,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.03,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/qwen-image-max/edit",
+  "display_name": "Qwen Image Max",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 3,
+    "required": true,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 3,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.075,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/qwen-image-max/text-to-image",
+  "display_name": "Qwen Image Max",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.075,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 16
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/recraft/v3/image-to-image",
+  "display_name": "Recraft V3",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_url",
+    "role": "content",
+    "max": 1,
+    "required": true,
+    "accepts_list": false
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.04,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "presets"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/recraft/v3/text-to-image",
+  "display_name": "Recraft V3",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.04,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "presets"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/recraft/v4.1/pro/text-to-image",
+  "display_name": "Recraft V4.1 Text to Image Pro",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.21,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "presets"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/recraft/v4.1/pro/text-to-vector",
+  "display_name": "Recraft V4.1 Text to Vector Pro",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.3,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "presets"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/recraft/v4.1/text-to-image",
+  "display_name": "Recraft V4.1 Text to Image",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.035,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "presets"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/recraft/v4.1/text-to-vector",
+  "display_name": "Recraft V4.1 Text to Vector",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.08,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "presets"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/recraft/v4.1/utility/pro/text-to-image",
+  "display_name": "Recraft V4.1 Utility Text to Image",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.21,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "presets"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/recraft/v4.1/utility/text-to-image",
+  "display_name": "Recraft V4.1 Text to Image Utility",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.035,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "presets"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/recraft/v4/pro/text-to-image",
+  "display_name": "Recraft V4 Pro",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.25,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "presets"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/recraft/v4/pro/text-to-vector",
+  "display_name": "Recraft V4 Pro (Vector)",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.3,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "presets"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/recraft/v4/text-to-image",
+  "display_name": "Recraft V4",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.04,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "presets"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "fal-ai/recraft/v4/text-to-vector",
+  "display_name": "Recraft V4 (Vector)",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.08,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "presets"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "google/nano-banana-2-lite",
+  "display_name": "Nano Banana 2 Lite",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3.75e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "512",
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "resolution"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "0.5K",
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "google/nano-banana-2.1",
+  "display_name": "Nano Banana 2.1",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3.5294e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "512",
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "resolution"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "0.5K",
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "google/nano-banana-2.1/edit",
+  "display_name": "Nano Banana 2.1 Edit",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 14,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3.5294e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "512",
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "resolution"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "0.5K",
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "google/nano-banana-lite",
+  "display_name": "Nano Banana Lite",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3.75e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K"
+  ],
+  "size_spec": {
+   "modes": [
+    "resolution"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "1K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "google/nano-banana-lite/edit",
+  "display_name": "Nano Banana Lite Edit",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 14,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3.75e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K"
+  ],
+  "size_spec": {
+   "modes": [
+    "resolution"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "1K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "ideogram/v4",
+  "display_name": "Ideogram V4.0 Text to Image",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.015,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "768",
+   "1K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "whitelist"
+   ],
+   "aspect_ratios": [],
+   "tiers": [
+    "1024x1024",
+    "1024x3072",
+    "1120x896",
+    "1152x2944",
+    "1152x864",
+    "1248x3328",
+    "1248x832",
+    "1280x3072",
+    "1280x720",
+    "1280x800",
+    "1296x3168",
+    "1440x2560",
+    "1440x2880",
+    "1440x720",
+    "1536x512",
+    "1600x2560",
+    "1664x2496",
+    "1728x2304",
+    "1792x2240",
+    "2048x2048",
+    "2240x1792",
+    "2304x1728",
+    "2496x1664",
+    "2560x1440",
+    "2560x1600",
+    "2880x1440",
+    "2944x1152",
+    "3072x1024",
+    "3072x1280",
+    "3168x1296",
+    "3328x1248",
+    "512x1536",
+    "720x1280",
+    "720x1440",
+    "800x1280",
+    "832x1248",
+    "864x1152",
+    "896x1120"
+   ],
+   "size_param": "size",
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3328,
+    "multiple_of": 32,
+    "max_area": 4194304,
+    "ratio_range": [
+     0.16666666666666666,
+     6
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "mode",
+   "modes": [
+    "TURBO",
+    "BALANCED",
+    "QUALITY"
+   ],
+   "param": "rendering_speed"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "ideogram/v4.5",
+  "display_name": "Ideogram V4.5 Text to Image",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 8,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.06,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "768",
+   "1K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "whitelist"
+   ],
+   "aspect_ratios": [],
+   "tiers": [
+    "1024x1024",
+    "1024x3072",
+    "1120x896",
+    "1152x2944",
+    "1152x864",
+    "1248x3328",
+    "1248x832",
+    "1280x3072",
+    "1280x720",
+    "1280x800",
+    "1296x3168",
+    "1440x2560",
+    "1440x2880",
+    "1440x720",
+    "1536x512",
+    "1600x2560",
+    "1664x2496",
+    "1728x2304",
+    "1792x2240",
+    "2048x2048",
+    "2240x1792",
+    "2304x1728",
+    "2496x1664",
+    "2560x1440",
+    "2560x1600",
+    "2880x1440",
+    "2944x1152",
+    "3072x1024",
+    "3072x1280",
+    "3168x1296",
+    "3328x1248",
+    "512x1536",
+    "720x1280",
+    "720x1440",
+    "800x1280",
+    "832x1248",
+    "864x1152",
+    "896x1120"
+   ],
+   "size_param": "size",
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3328,
+    "multiple_of": 32,
+    "max_area": 4194304,
+    "ratio_range": [
+     0.16666666666666666,
+     6
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  },
+  "prompt_enhance": {
+   "param": "enable_prompt_expansion",
+   "off_value": false
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "ideogram/v4.5/edit",
+  "display_name": "Ideogram V4.5 Edit",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_url",
+    "role": "content",
+    "max": 1,
+    "required": true,
+    "accepts_list": false
+   },
+   {
+    "name": "reference_image_urls",
+    "role": "content",
+    "max": 4,
+    "required": false,
+    "accepts_list": true
+   },
+   {
+    "name": "mask_url",
+    "role": "mask",
+    "max": 1,
+    "required": false,
+    "accepts_list": false
+   }
+  ],
+  "max_reference_images": 5,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 8,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.06,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "768",
+   "1K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "whitelist"
+   ],
+   "aspect_ratios": [],
+   "tiers": [
+    "1024x1024",
+    "1024x3072",
+    "1120x896",
+    "1152x2944",
+    "1152x864",
+    "1248x3328",
+    "1248x832",
+    "1280x3072",
+    "1280x720",
+    "1280x800",
+    "1296x3168",
+    "1440x2560",
+    "1440x2880",
+    "1440x720",
+    "1536x512",
+    "1600x2560",
+    "1664x2496",
+    "1728x2304",
+    "1792x2240",
+    "2048x2048",
+    "2240x1792",
+    "2304x1728",
+    "2496x1664",
+    "2560x1440",
+    "2560x1600",
+    "2880x1440",
+    "2944x1152",
+    "3072x1024",
+    "3072x1280",
+    "3168x1296",
+    "3328x1248",
+    "512x1536",
+    "720x1280",
+    "720x1440",
+    "800x1280",
+    "832x1248",
+    "864x1152",
+    "896x1120"
+   ],
+   "size_param": "size",
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3328,
+    "multiple_of": 32,
+    "max_area": 4194304,
+    "ratio_range": [
+     0.16666666666666666,
+     6
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  },
+  "prompt_enhance": {
+   "param": "enable_prompt_expansion",
+   "off_value": false
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "ideogram/v4/fast",
+  "display_name": "V4.0q [fast]",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.0105,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "768",
+   "1K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "whitelist"
+   ],
+   "aspect_ratios": [],
+   "tiers": [
+    "1024x1024",
+    "1024x3072",
+    "1120x896",
+    "1152x2944",
+    "1152x864",
+    "1248x3328",
+    "1248x832",
+    "1280x3072",
+    "1280x720",
+    "1280x800",
+    "1296x3168",
+    "1440x2560",
+    "1440x2880",
+    "1440x720",
+    "1536x512",
+    "1600x2560",
+    "1664x2496",
+    "1728x2304",
+    "1792x2240",
+    "2048x2048",
+    "2240x1792",
+    "2304x1728",
+    "2496x1664",
+    "2560x1440",
+    "2560x1600",
+    "2880x1440",
+    "2944x1152",
+    "3072x1024",
+    "3072x1280",
+    "3168x1296",
+    "3328x1248",
+    "512x1536",
+    "720x1280",
+    "720x1440",
+    "800x1280",
+    "832x1248",
+    "864x1152",
+    "896x1120"
+   ],
+   "size_param": "size",
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3328,
+    "multiple_of": 32,
+    "max_area": 4194304,
+    "ratio_range": [
+     0.16666666666666666,
+     6
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "mode",
+   "modes": [
+    "TURBO",
+    "BALANCED",
+    "QUALITY"
+   ],
+   "param": "rendering_speed"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "ideogram/v4/image-to-image",
+  "display_name": "Ideogram V4.0q Image to Image",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_url",
+    "role": "content",
+    "max": 1,
+    "required": true,
+    "accepts_list": false
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.015,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "768",
+   "1K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "whitelist"
+   ],
+   "aspect_ratios": [],
+   "tiers": [
+    "1024x1024",
+    "1024x3072",
+    "1120x896",
+    "1152x2944",
+    "1152x864",
+    "1248x3328",
+    "1248x832",
+    "1280x3072",
+    "1280x720",
+    "1280x800",
+    "1296x3168",
+    "1440x2560",
+    "1440x2880",
+    "1440x720",
+    "1536x512",
+    "1600x2560",
+    "1664x2496",
+    "1728x2304",
+    "1792x2240",
+    "2048x2048",
+    "2240x1792",
+    "2304x1728",
+    "2496x1664",
+    "2560x1440",
+    "2560x1600",
+    "2880x1440",
+    "2944x1152",
+    "3072x1024",
+    "3072x1280",
+    "3168x1296",
+    "3328x1248",
+    "512x1536",
+    "720x1280",
+    "720x1440",
+    "800x1280",
+    "832x1248",
+    "864x1152",
+    "896x1120"
+   ],
+   "size_param": "size",
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3328,
+    "multiple_of": 32,
+    "max_area": 4194304,
+    "ratio_range": [
+     0.16666666666666666,
+     6
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "mode",
+   "modes": [
+    "TURBO",
+    "BALANCED",
+    "QUALITY"
+   ],
+   "param": "rendering_speed"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "ideogram/v4/instant",
+  "display_name": "V4.0q [instant]",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.0075,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "768",
+   "1K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "whitelist"
+   ],
+   "aspect_ratios": [],
+   "tiers": [
+    "1024x1024",
+    "1024x3072",
+    "1120x896",
+    "1152x2944",
+    "1152x864",
+    "1248x3328",
+    "1248x832",
+    "1280x3072",
+    "1280x720",
+    "1280x800",
+    "1296x3168",
+    "1440x2560",
+    "1440x2880",
+    "1440x720",
+    "1536x512",
+    "1600x2560",
+    "1664x2496",
+    "1728x2304",
+    "1792x2240",
+    "2048x2048",
+    "2240x1792",
+    "2304x1728",
+    "2496x1664",
+    "2560x1440",
+    "2560x1600",
+    "2880x1440",
+    "2944x1152",
+    "3072x1024",
+    "3072x1280",
+    "3168x1296",
+    "3328x1248",
+    "512x1536",
+    "720x1280",
+    "720x1440",
+    "800x1280",
+    "832x1248",
+    "864x1152",
+    "896x1120"
+   ],
+   "size_param": "size",
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3328,
+    "multiple_of": 32,
+    "max_area": 4194304,
+    "ratio_range": [
+     0.16666666666666666,
+     6
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "openai/gpt-image-2",
+  "display_name": "GPT Image 2 API",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": true,
+  "background_param": "background",
+  "max_images_per_call": 4,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3840,
+    "multiple_of": 16,
+    "min_area": 655360,
+    "max_area": 8294400,
+    "ratio_range": [
+     0.3333333333333333,
+     3
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "openai/gpt-image-2.5/flare/edit",
+  "display_name": "GPT Image 2.5 Flare Edit",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 16,
+    "required": true,
+    "accepts_list": true
+   },
+   {
+    "name": "mask_url",
+    "role": "mask",
+    "max": 1,
+    "required": false,
+    "accepts_list": false
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": true,
+  "background_param": "background",
+  "max_images_per_call": 10,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3840,
+    "multiple_of": 16,
+    "min_area": 655360,
+    "max_area": 8294400,
+    "ratio_range": [
+     0.3333333333333333,
+     3
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "openai/gpt-image-2.5/flare/text-to-image",
+  "display_name": "GPT Image 2.5 Flare Text to Image",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": true,
+  "background_param": "background",
+  "max_images_per_call": 10,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3840,
+    "multiple_of": 16,
+    "min_area": 655360,
+    "max_area": 8294400,
+    "ratio_range": [
+     0.3333333333333333,
+     3
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "openai/gpt-image-2.5/sunburst/edit",
+  "display_name": "GPT Image 2.5 Sunburst Edit ",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 16,
+    "required": true,
+    "accepts_list": true
+   },
+   {
+    "name": "mask_url",
+    "role": "mask",
+    "max": 1,
+    "required": false,
+    "accepts_list": false
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": true,
+  "background_param": "background",
+  "max_images_per_call": 10,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3840,
+    "multiple_of": 16,
+    "min_area": 655360,
+    "max_area": 8294400,
+    "ratio_range": [
+     0.3333333333333333,
+     3
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "openai/gpt-image-2.5/sunburst/text-to-image",
+  "display_name": "GPT Image 2.5 Sunburst Text to Image",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": true,
+  "background_param": "background",
+  "max_images_per_call": 10,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3840,
+    "multiple_of": 16,
+    "min_area": 655360,
+    "max_area": 8294400,
+    "ratio_range": [
+     0.3333333333333333,
+     3
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "openai/gpt-image-2/edit",
+  "display_name": "GPT Image 2 API",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "content",
+    "max": 16,
+    "required": true,
+    "accepts_list": true
+   },
+   {
+    "name": "mask_url",
+    "role": "mask",
+    "max": 1,
+    "required": false,
+    "accepts_list": false
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": true,
+  "background_param": "background",
+  "max_images_per_call": 4,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [],
+  "resolutions": [
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3840,
+    "multiple_of": 16,
+    "min_area": 655360,
+    "max_area": 8294400,
+    "ratio_range": [
+     0.3333333333333333,
+     3
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "recraft/v4.1/flash/text-to-image",
+  "display_name": "Recraft V4.1 Flash Text to Image",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.007,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "presets"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "recraft/v4/style/pro/text-to-image",
+  "display_name": "Recraft V4 Styles Pro Text to Image",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "style",
+    "max": 10,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.1,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "presets"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "recraft/v4/style/pro/text-to-vector",
+  "display_name": "Recraft V4 Styles Pro Text to Vector",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "style",
+    "max": 10,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.12,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "presets"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "recraft/v4/style/text-to-image",
+  "display_name": "Recraft V4 Styles Text to Image",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "style",
+    "max": 10,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.035,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "presets"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "fal",
+  "model_id": "recraft/v4/style/text-to-vector",
+  "display_name": "Recraft V4 Styles Text to Vector",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "image_urls",
+    "role": "style",
+    "max": 10,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.05,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "presets"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ }
+]

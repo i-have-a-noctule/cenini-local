@@ -1,0 +1,458 @@
+[
+ {
+  "provider": "google",
+  "model_id": "gemini-2.5-flash-image",
+  "display_name": "Nano Banana (Gemini 2.5 Flash Image)",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input",
+    "role": "content",
+    "max": null,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "bytes"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.039,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "deprecated",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "1K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  },
+  "released": "2025-10-02"
+ },
+ {
+  "provider": "google",
+  "model_id": "gemini-3-pro-image",
+  "display_name": "Nano Banana Pro (Gemini 3 Pro Image)",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input",
+    "role": "content",
+    "max": 14,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 0,
+  "input_transport": [
+   "bytes"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 0.00012,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  },
+  "released": "2026-05-28"
+ },
+ {
+  "provider": "google",
+  "model_id": "gemini-3.1-flash-image",
+  "display_name": "Nano Banana 2 (Gemini 3.1 Flash Image)",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input",
+    "role": "content",
+    "max": 14,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 0,
+  "input_transport": [
+   "bytes"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 6e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "deprecated",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "512",
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "512",
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  },
+  "released": "2026-05-28"
+ },
+ {
+  "provider": "google",
+  "model_id": "gemini-3.1-flash-lite-image",
+  "display_name": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input",
+    "role": "content",
+    "max": 14,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 0,
+  "input_transport": [
+   "bytes"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "1K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  },
+  "released": "2026-06-30"
+ },
+ {
+  "provider": "google",
+  "model_id": "gemini-nano-banana-2.1",
+  "display_name": "Nano Banana 2.1",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input",
+    "role": "content",
+    "max": 14,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 0,
+  "input_transport": [
+   "bytes"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  },
+  "released": "2026-10-06"
+ },
+ {
+  "provider": "google",
+  "model_id": "gemini-nano-banana-3",
+  "display_name": "Nano Banana 3",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input",
+    "role": "content",
+    "max": 14,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 0,
+  "input_transport": [
+   "bytes"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "price_table",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  },
+  "released": "2026-12-08"
+ }
+]

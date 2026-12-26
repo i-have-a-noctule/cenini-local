@@ -1,0 +1,201 @@
+{
+  "instructions": "Cenini Local generates images on this computer with the user's own provider keys.\n- Call cenini___check_status once per session first. It lists the providers with a key, their models and the output folder.\n- To make several images, plan them all first and send them in one cenini___generate_image call with images (up to 15), so the user sees one card. When the user sees the card, tell the user in one sentence and stop: do not poll. Call cenini___check_generation(batch_id) only when you need the file paths now or this client shows no card.\n- Split each image into scene (what it shows) and description (how it looks). cenini___generate_image has no prompt argument.\n- Every image is saved as a file in the output folder; the replies give each absolute path.\n- The provider bills the user directly. Report any 'downgrades' to the user.",
+  "tools": [
+    {
+      "name": "generate_image",
+      "description": "Start image generation on this computer with the user's own provider key. Pass scene for one image, or images for up to 15 images with one scene each. scene is what the image shows; description is how it looks. There is no prompt argument. When you need several images, plan every image first, then send them all in one call with images: the user then sees them in one card. Set the shared settings once at the top level. It returns a batch_id at once. When the user sees the Cenini card, tell the user in one sentence and stop; the card shows the progress. Call cenini___check_generation(batch_id) only when you need the file paths for a next step, or when this client shows no card. Each image is saved to the output folder that cenini___check_status names.",
+      "input_schema": {
+        "type": "object",
+        "properties": [
+          {
+            "name": "scene",
+            "type": "string",
+            "description": "What the image shows: subject, action, setting. Not how it looks: that goes in description."
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "description": "How the image looks: medium, palette, lighting, mood."
+          },
+          {
+            "name": "provider",
+            "type": "string",
+            "description": "One of the providers with a key: {providers}. Default: {default_provider}."
+          },
+          {
+            "name": "model",
+            "type": "string",
+            "description": "A model id of the provider from cenini___check_status. Default: the provider's default model."
+          },
+          {
+            "name": "aspect_ratio",
+            "type": "string",
+            "description": "One of: 1:1, 16:9, 9:16, 4:3, 3:4, 3:2, 2:3, 4:5, 5:4, 21:9, 9:21, 2:1, 1:2. Default: 1:1."
+          },
+          {
+            "name": "resolution",
+            "type": "string",
+            "description": "One of: 512, 768, 1K, 1.5K, 2K, 4K. Default: 1K."
+          },
+          {
+            "name": "quality",
+            "type": "string",
+            "description": "One of: auto, low, medium, high. Default: auto, the provider's own default."
+          },
+          {
+            "name": "transparency",
+            "type": "boolean",
+            "description": "true asks for a transparent background, on a model that draws one."
+          },
+          {
+            "name": "output_format",
+            "type": "string",
+            "description": "One of: png, jpeg, webp. Default: png. Cenini converts when the model returns another format."
+          },
+          {
+            "name": "input_images",
+            "type": "array",
+            "description": "Reference or edit images: http(s) URLs, base64, data URLs or absolute file paths on this computer.",
+            "items": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "seed",
+            "type": "integer",
+            "description": "A fixed seed, when the model accepts one."
+          },
+          {
+            "name": "images",
+            "type": "array",
+            "description": "Up to 15 images in one call, each with its own scene. The top-level arguments are shared; a field set on an item replaces it for that item.",
+            "items": {
+              "type": "object",
+              "properties": [
+                {
+                  "name": "scene",
+                  "type": "string",
+                  "description": "What the image shows: subject, action, setting. Not how it looks: that goes in description."
+                },
+                {
+                  "name": "description",
+                  "type": "string",
+                  "description": "How the image looks: medium, palette, lighting, mood."
+                },
+                {
+                  "name": "provider",
+                  "type": "string",
+                  "description": "One of the providers with a key: {providers}. Default: {default_provider}."
+                },
+                {
+                  "name": "model",
+                  "type": "string",
+                  "description": "A model id of the provider from cenini___check_status. Default: the provider's default model."
+                },
+                {
+                  "name": "aspect_ratio",
+                  "type": "string",
+                  "description": "One of: 1:1, 16:9, 9:16, 4:3, 3:4, 3:2, 2:3, 4:5, 5:4, 21:9, 9:21, 2:1, 1:2. Default: 1:1."
+                },
+                {
+                  "name": "resolution",
+                  "type": "string",
+                  "description": "One of: 512, 768, 1K, 1.5K, 2K, 4K. Default: 1K."
+                },
+                {
+                  "name": "quality",
+                  "type": "string",
+                  "description": "One of: auto, low, medium, high. Default: auto, the provider's own default."
+                },
+                {
+                  "name": "transparency",
+                  "type": "boolean",
+                  "description": "true asks for a transparent background, on a model that draws one."
+                },
+                {
+                  "name": "output_format",
+                  "type": "string",
+                  "description": "One of: png, jpeg, webp. Default: png. Cenini converts when the model returns another format."
+                },
+                {
+                  "name": "input_images",
+                  "type": "array",
+                  "description": "Reference or edit images: http(s) URLs, base64, data URLs or absolute file paths on this computer.",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "seed",
+                  "type": "integer",
+                  "description": "A fixed seed, when the model accepts one."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "ui": {
+        "resource_uri": "ui://cenini/app.html"
+      }
+    },
+    {
+      "name": "check_generation",
+      "description": "Waits for the jobs that cenini___generate_image started and returns their results: for each image, its absolute file path, size and format. Pass the batch_id of a call, or a job_id for one job. It waits up to wait_seconds (at most 45). If a job still runs after that, the reply says so: call it again.",
+      "input_schema": {
+        "type": "object",
+        "properties": [
+          {
+            "name": "batch_id",
+            "type": "string",
+            "description": "The batch_id from cenini___generate_image."
+          },
+          {
+            "name": "job_id",
+            "type": "string",
+            "description": "The job_id of one job. Do not pass it with batch_id."
+          },
+          {
+            "name": "wait_seconds",
+            "type": "integer",
+            "description": "How long to wait for running jobs, 0 to 45. Default: 45."
+          }
+        ]
+      }
+    },
+    {
+      "name": "check_status",
+      "description": "Call once per session, first. Lists each provider, whether it has a key, its default model and its top models, and the absolute path of the folder where images are saved.",
+      "input_schema": {
+        "type": "object",
+        "properties": []
+      }
+    },
+    {
+      "name": "generation_feed",
+      "description": "Lists the generations of one session for the Cenini card.",
+      "input_schema": {
+        "type": "object",
+        "properties": [
+          {
+            "name": "session",
+            "type": "string",
+            "description": "The session from the generate_image reply.",
+            "required": true
+          },
+          {
+            "name": "since_ms",
+            "type": "integer",
+            "description": "Only entries changed after this time, in epoch milliseconds."
+          }
+        ]
+      },
+      "ui": {
+        "resource_uri": "ui://cenini/app.html",
+        "visibility": [
+          "app"
+        ]
+      }
+    }
+  ]
+}

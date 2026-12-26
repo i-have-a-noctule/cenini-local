@@ -1,0 +1,53 @@
+[project]
+name = "cenini-local"
+version = "0.0.1"
+description = "Cenini image generation on your own computer, with your own provider keys, as an MCP server"
+license = "AGPL-3.0-only"
+readme = "README.md"
+requires-python = ">=3.12"
+keywords = ["mcp", "image-generation", "claude", "cursor", "codex", "ai-agents"]
+classifiers = [
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+    "cenini-engine[mcp]==0.0.1",
+    "httpx>=0.28.1",
+    "mcp>=2.4.0,<2.5",
+    "pydantic>=2.14.1",
+    "pydantic-settings>=2.16.1",
+    "structlog>=26.1.0",
+    "uvicorn>=0.54.0",
+]
+
+[project.urls]
+Repository = "https://github.com/i-have-a-noctule/cenini-local"
+Issues = "https://github.com/i-have-a-noctule/cenini-local/issues"
+
+[project.scripts]
+cenini-local = "cenini_local.__main__:main"
+
+[tool.uv.sources]
+cenini-engine = { workspace = true }
+
+# The README images load from GitHub; they stay out of the download.
+[tool.hatch.build.targets.sdist]
+exclude = ["assets"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cenini_local"]
+artifacts = ["src/cenini_local/ui/app.html"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+# Cenini Local is open source and runs on the user's computer: no hosted core, no AWS SDK.
+[tool.ruff]
+extend = "../../pyproject.toml"
+
+[tool.ruff.lint.flake8-tidy-imports.banned-api]
+"cenini_core".msg = "cenini_local is open source; it builds on cenini_engine, never on the hosted core."
+"boto3".msg = "cenini_local runs off AWS."
+"botocore".msg = "cenini_local runs off AWS."
+"cenini_testkit".msg = "Production code never imports the test kit."

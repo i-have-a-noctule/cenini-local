@@ -1,0 +1,440 @@
+[
+ {
+  "provider": "openai",
+  "model_id": "gpt-image-2",
+  "display_name": "OpenAI GPT Image 2",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "image",
+    "role": "content",
+    "max": 16,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 0,
+  "input_transport": [
+   "bytes"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": false,
+  "max_images_per_call": 10,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3840,
+    "multiple_of": 16,
+    "min_area": 655360,
+    "max_area": 8294400,
+    "ratio_range": [
+     0.3333333333333333,
+     3
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  },
+  "released": "2026-04-21",
+  "batch": true
+ },
+ {
+  "provider": "openai",
+  "model_id": "gpt-image-2.5-flare",
+  "display_name": "OpenAI GPT Image 2.5 Flare",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "image",
+    "role": "content",
+    "max": 16,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 0,
+  "input_transport": [
+   "bytes"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": true,
+  "max_images_per_call": 10,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3840,
+    "multiple_of": 16,
+    "min_area": 655360,
+    "max_area": 8294400,
+    "ratio_range": [
+     0.3333333333333333,
+     3
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  },
+  "released": "2026-09-08",
+  "batch": true
+ },
+ {
+  "provider": "openai",
+  "model_id": "gpt-image-2.5-sunburst",
+  "display_name": "OpenAI GPT Image 2.5 Sunburst",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "image",
+    "role": "content",
+    "max": 16,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 0,
+  "input_transport": [
+   "bytes"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": true,
+  "max_images_per_call": 10,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3840,
+    "multiple_of": 16,
+    "min_area": 655360,
+    "max_area": 8294400,
+    "ratio_range": [
+     0.3333333333333333,
+     3
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  },
+  "released": "2026-09-08",
+  "batch": true
+ },
+ {
+  "provider": "openai",
+  "model_id": "gpt-image-2.6-flare",
+  "display_name": "OpenAI GPT Image 2.6 Flare",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "image",
+    "role": "content",
+    "max": 16,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 0,
+  "input_transport": [
+   "bytes"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": true,
+  "max_images_per_call": 10,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3840,
+    "multiple_of": 16,
+    "min_area": 655360,
+    "max_area": 8294400,
+    "ratio_range": [
+     0.3333333333333333,
+     3
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  },
+  "released": "2026-11-04"
+ },
+ {
+  "provider": "openai",
+  "model_id": "gpt-image-2.6-sunburst",
+  "display_name": "OpenAI GPT Image 2.6 Sunburst",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "image",
+    "role": "content",
+    "max": 16,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 0,
+  "input_transport": [
+   "bytes"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": true,
+  "max_images_per_call": 10,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3840,
+    "multiple_of": 16,
+    "min_area": 655360,
+    "max_area": 8294400,
+    "ratio_range": [
+     0.3333333333333333,
+     3
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  },
+  "released": "2026-11-04"
+ }
+]

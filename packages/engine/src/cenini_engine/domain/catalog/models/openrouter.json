@@ -1,0 +1,4270 @@
+[
+ {
+  "provider": "openrouter",
+  "model_id": "black-forest-labs/flux-3-image",
+  "display_name": "Black Forest Labs: FLUX 3 Image",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 10,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.048,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9",
+   "9:21",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "768",
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9",
+    "9:21",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [
+    "768",
+    "1K",
+    "1.5K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "black-forest-labs/flux-3-image-klein",
+  "display_name": "Black Forest Labs: FLUX 3 Image Klein",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 10,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.009,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9",
+   "9:21",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "768",
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9",
+    "9:21",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [
+    "768",
+    "1K",
+    "1.5K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "black-forest-labs/flux.2-flex",
+  "display_name": "Black Forest Labs: FLUX.2 Flex",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 8,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 8,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.06,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "black-forest-labs/flux.2-klein-4b",
+  "display_name": "Black Forest Labs: FLUX.2 Klein 4B",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 4,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 4,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.014,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "black-forest-labs/flux.2-max",
+  "display_name": "Black Forest Labs: FLUX.2 Max",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 8,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 8,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.07,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "black-forest-labs/flux.2-pro",
+  "display_name": "Black Forest Labs: FLUX.2 Pro",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 8,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 8,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg"
+  ],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": true,
+  "pricing": {
+   "unit": "megapixel",
+   "price_usd": 0.03,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "bytedance-seed/seedream-4.5",
+  "display_name": "ByteDance Seed: Seedream 4.5",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 14,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 10,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.04,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9",
+   "9:21",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9",
+    "9:21",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "bytedance-seed/seedream-5-0-flash",
+  "display_name": "ByteDance Seed: Seedream 5.0 Flash",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 14,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.018,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9",
+   "9:21",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "1K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9",
+    "9:21",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [
+    "1K",
+    "2K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "bytedance-seed/seedream-5-0-lite",
+  "display_name": "ByteDance Seed: Seedream 5.0 Lite",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 14,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 4,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.035,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9",
+   "9:21",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9",
+    "9:21",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "bytedance-seed/seedream-5-0-pro",
+  "display_name": "ByteDance Seed: Seedream 5.0 Pro",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 14,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.045,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9",
+   "9:21",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "1K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9",
+    "9:21",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [
+    "1K",
+    "2K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "google/gemini-2.5-flash-image",
+  "display_name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 3,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 3,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "google/gemini-3-pro-image",
+  "display_name": "Google: Nano Banana Pro (Gemini 3 Pro Image)",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 14,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 0.00012,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "google/gemini-3-pro-image-preview",
+  "display_name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 14,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 6e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "preview",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "google/gemini-3.1-flash-image",
+  "display_name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image)",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 14,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 6.6e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "512",
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "512",
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "google/gemini-3.1-flash-image-preview",
+  "display_name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 14,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 6e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "preview",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "512",
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "512",
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "google/gemini-3.1-flash-lite-image",
+  "display_name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 14,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "1K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "google/gemini-nano-banana-2.1",
+  "display_name": "Google: Nano Banana 2.1",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 14,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 14,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "21:9"
+   ],
+   "tiers": [
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "krea/k3-edit",
+  "display_name": "Krea: K3 Edit",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 8,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 8,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": null,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:2",
+   "2:3",
+   "4:5"
+  ],
+  "resolutions": [
+   "1K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:2",
+    "2:3",
+    "4:5"
+   ],
+   "tiers": [
+    "1K",
+    "2K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "mode",
+   "modes": [
+    "fast",
+    "high",
+    "ultra"
+   ],
+   "param": "thinking_mode"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "krea/krea-2-large",
+  "display_name": "Krea: Krea 2 Large",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 1,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": null,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:2",
+   "2:3",
+   "4:5"
+  ],
+  "resolutions": [
+   "1K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:2",
+    "2:3",
+    "4:5"
+   ],
+   "tiers": [
+    "1K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "krea/krea-2-medium",
+  "display_name": "Krea: Krea 2 Medium",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 1,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": null,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:2",
+   "2:3",
+   "4:5"
+  ],
+  "resolutions": [
+   "1K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:2",
+    "2:3",
+    "4:5"
+   ],
+   "tiers": [
+    "1K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "krea/krea-2-medium-turbo",
+  "display_name": "Krea: Krea 2 Medium Turbo",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 1,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": null,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:2",
+   "2:3",
+   "4:5"
+  ],
+  "resolutions": [
+   "1K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:2",
+    "2:3",
+    "4:5"
+   ],
+   "tiers": [
+    "1K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "microsoft/mai-image-2.5",
+  "display_name": "Microsoft AI: MAI-Image-2.5",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 1,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 4.7e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "microsoft/mai-image-2.5-pro",
+  "display_name": "Microsoft AI: MAI-Image-2.5 Pro",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 1,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 0.000108,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "microsoft/mai-image-2.6",
+  "display_name": "Microsoft AI: MAI-Image-2.6",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 5,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 5,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3.8e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "microsoft/mai-image-2.6-flash",
+  "display_name": "Microsoft AI: MAI-Image-2.6 Flash",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 5,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 5,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 1.9e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3"
+  ],
+  "resolutions": [],
+  "size_spec": {
+   "modes": [
+    "aspect_ratio"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3"
+   ],
+   "tiers": []
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "openai/gpt-5-image",
+  "display_name": "OpenAI: GPT-5 Image",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 16,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": true,
+  "max_images_per_call": 10,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 4e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "3:2",
+   "2:3"
+  ],
+  "resolutions": [
+   "1K",
+   "1.5K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "3:2",
+    "2:3"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 1024,
+    "max_side": 1536,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.6666666666666666,
+     1.5
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "openai/gpt-5-image-mini",
+  "display_name": "OpenAI: GPT-5 Image Mini",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 16,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": true,
+  "max_images_per_call": 10,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 8e-06,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "3:2",
+   "2:3"
+  ],
+  "resolutions": [
+   "1K",
+   "1.5K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "3:2",
+    "2:3"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 1024,
+    "max_side": 1536,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.6666666666666666,
+     1.5
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "openai/gpt-5.4-image-2",
+  "display_name": "OpenAI: GPT-5.4 Image 2",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 16,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 10,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3840,
+    "multiple_of": 16,
+    "min_area": 655360,
+    "max_area": 8294400,
+    "ratio_range": [
+     0.3333333333333333,
+     3
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "openai/gpt-image-1",
+  "display_name": "OpenAI: GPT Image 1",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 16,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": true,
+  "max_images_per_call": 10,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 4e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "3:2",
+   "2:3"
+  ],
+  "resolutions": [
+   "1K",
+   "1.5K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "3:2",
+    "2:3"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 1024,
+    "max_side": 1536,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.6666666666666666,
+     1.5
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "openai/gpt-image-1-mini",
+  "display_name": "OpenAI: GPT Image 1 Mini",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 16,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": true,
+  "max_images_per_call": 10,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 8e-06,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "3:2",
+   "2:3"
+  ],
+  "resolutions": [
+   "1K",
+   "1.5K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "3:2",
+    "2:3"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 1024,
+    "max_side": 1536,
+    "multiple_of": 16,
+    "ratio_range": [
+     0.6666666666666666,
+     1.5
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "openai/gpt-image-2",
+  "display_name": "OpenAI: GPT Image 2",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 16,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 10,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3840,
+    "multiple_of": 16,
+    "min_area": 655360,
+    "max_area": 8294400,
+    "ratio_range": [
+     0.3333333333333333,
+     3
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "openai/gpt-image-2.5-flare",
+  "display_name": "OpenAI: GPT Image 2.5 Flare",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 16,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": true,
+  "max_images_per_call": 10,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3840,
+    "multiple_of": 16,
+    "min_area": 655360,
+    "max_area": 8294400,
+    "ratio_range": [
+     0.3333333333333333,
+     3
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ]
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "openai/gpt-image-2.5-sunburst",
+  "display_name": "OpenAI: GPT Image 2.5 Sunburst",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 16,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 16,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": true,
+  "max_images_per_call": 10,
+  "seed": false,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 3e-05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "1.5K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 3840,
+    "multiple_of": 16,
+    "min_area": 655360,
+    "max_area": 8294400,
+    "ratio_range": [
+     0.3333333333333333,
+     3
+    ]
+   }
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ]
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "qwen/qwen-image-2.1-pro",
+  "display_name": "Qwen: Qwen Image 2.1 Pro",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 4,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 4,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.046,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "1K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [
+    "1K",
+    "2K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "qwen/qwen-image-2.1-turbo",
+  "display_name": "Qwen: Qwen Image 2.1 Turbo",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 4,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 4,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.0184,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "1K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [
+    "1K",
+    "2K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "qwen/qwen-image-3",
+  "display_name": "Qwen: Qwen Image 3",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 3,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 3,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.03,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "1K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [
+    "1K",
+    "2K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "qwen/qwen-image-3-pro",
+  "display_name": "Qwen: Qwen Image 3 Pro",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 3,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 3,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": true,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.04,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "1K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [
+    "1K",
+    "2K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "recraft/recraft-v3",
+  "display_name": "Recraft: Recraft V3",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 1,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.04,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [
+   "1K",
+   "1.5K"
+  ],
+  "size_spec": {
+   "modes": [
+    "whitelist"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": [
+    "1024x1024",
+    "1820x1024",
+    "1024x1820",
+    "1365x1024",
+    "1024x1365"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "recraft/recraft-v4",
+  "display_name": "Recraft: Recraft V4",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 1,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.04,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [
+   "1K"
+  ],
+  "size_spec": {
+   "modes": [
+    "whitelist"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": [
+    "1024x1024",
+    "1344x768",
+    "768x1344",
+    "1216x896",
+    "896x1216"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "recraft/recraft-v4-pro",
+  "display_name": "Recraft: Recraft V4 Pro",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 1,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.25,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "whitelist"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": [
+    "2048x2048",
+    "2688x1536",
+    "1536x2688",
+    "2432x1792",
+    "1792x2432"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "recraft/recraft-v4-pro-vector",
+  "display_name": "Recraft: Recraft V4 Pro Vector",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 1,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.3,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 1
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "recraft/recraft-v4-styles",
+  "display_name": "Recraft: Recraft V4 Styles",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 10,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.035,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "1K"
+  ],
+  "size_spec": {
+   "modes": [
+    "whitelist"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [
+    "1024x1024",
+    "1344x768",
+    "768x1344",
+    "1216x896",
+    "896x1216",
+    "1280x832",
+    "832x1280",
+    "896x1152",
+    "1152x896",
+    "1536x768",
+    "768x1536"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "recraft/recraft-v4-styles-pro",
+  "display_name": "Recraft: Recraft V4 Styles Pro",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 10,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.1,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "whitelist"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [
+    "2048x2048",
+    "2688x1536",
+    "1536x2688",
+    "2432x1792",
+    "1792x2432",
+    "2560x1664",
+    "1664x2560",
+    "1792x2304",
+    "2304x1792",
+    "3072x1536",
+    "1536x3072"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "recraft/recraft-v4-styles-pro-vector",
+  "display_name": "Recraft: Recraft V4 Styles Pro Vector",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 10,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.12,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 1
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "recraft/recraft-v4-styles-vector",
+  "display_name": "Recraft: Recraft V4 Styles Vector",
+  "task": "edit",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 10,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 1,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 1
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "recraft/recraft-v4-vector",
+  "display_name": "Recraft: Recraft V4 Vector",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 1,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.08,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 1
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "recraft/recraft-v4.1",
+  "display_name": "Recraft: Recraft V4.1",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 1,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.035,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [
+   "1K"
+  ],
+  "size_spec": {
+   "modes": [
+    "whitelist"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": [
+    "1024x1024",
+    "1344x768",
+    "768x1344",
+    "1216x896",
+    "896x1216"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "recraft/recraft-v4.1-flash",
+  "display_name": "Recraft: Recraft V4.1 Flash",
+  "task": "t2i",
+  "image_inputs": [],
+  "max_reference_images": 0,
+  "min_reference_images": 0,
+  "input_transport": [],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.007,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [
+   "1K"
+  ],
+  "size_spec": {
+   "modes": [
+    "whitelist"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": [
+    "1024x1024",
+    "1344x768",
+    "768x1344",
+    "1216x896",
+    "896x1216"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "recraft/recraft-v4.1-pro",
+  "display_name": "Recraft: Recraft V4.1 Pro",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 1,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.21,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "whitelist"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": [
+    "2048x2048",
+    "2688x1536",
+    "1536x2688",
+    "2432x1792",
+    "1792x2432"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "recraft/recraft-v4.1-pro-vector",
+  "display_name": "Recraft: Recraft V4.1 Pro Vector",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 1,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.3,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 1
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "recraft/recraft-v4.1-utility",
+  "display_name": "Recraft: Recraft V4.1 Utility",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 1,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.035,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [
+   "1K"
+  ],
+  "size_spec": {
+   "modes": [
+    "whitelist"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": [
+    "1024x1024",
+    "1344x768",
+    "768x1344",
+    "1216x896",
+    "896x1216"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "recraft/recraft-v4.1-utility-pro",
+  "display_name": "Recraft: Recraft V4.1 Utility Pro",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 1,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.21,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "whitelist"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": [
+    "2048x2048",
+    "2688x1536",
+    "1536x2688",
+    "2432x1792",
+    "1792x2432"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "recraft/recraft-v4.1-vector",
+  "display_name": "Recraft: Recraft V4.1 Vector",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 1,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 1,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 6,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.08,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4"
+  ],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 512,
+    "max_side": 2048,
+    "multiple_of": 1
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "sourceful/riverflow-v2-fast",
+  "display_name": "Sourceful: Riverflow V2 Fast",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 4,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 4,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.02,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9"
+   ],
+   "tiers": [
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "sourceful/riverflow-v2-pro",
+  "display_name": "Sourceful: Riverflow V2 Pro",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 10,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.15,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9"
+   ],
+   "tiers": [
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "sourceful/riverflow-v2.5-fast",
+  "display_name": "Sourceful: Riverflow V2.5 Fast",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 4,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 4,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "jpeg"
+  ],
+  "transparency": true,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.019,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9"
+   ],
+   "tiers": [
+    "1K",
+    "2K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "sourceful/riverflow-v2.5-pro",
+  "display_name": "Sourceful: Riverflow V2.5 Pro",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 10,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 10,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [
+   "png",
+   "jpeg",
+   "webp"
+  ],
+  "transparency": true,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.13,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "21:9"
+  ],
+  "resolutions": [
+   "1K",
+   "2K",
+   "4K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "21:9"
+   ],
+   "tiers": [
+    "1K",
+    "2K",
+    "4K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "tencent/hy-image-v3.5-preview",
+  "display_name": "Tencent: Hy Image 3.5 Preview",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 20,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 20,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": true,
+  "pricing": {
+   "unit": "token",
+   "price_usd": 1.6e-06,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "preview",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "4:5",
+   "5:4",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "512",
+   "768",
+   "1K",
+   "1.5K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "pixels"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "4:5",
+    "5:4",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [],
+   "pixel": {
+    "min_side": 256,
+    "max_side": 8192,
+    "multiple_of": 64,
+    "max_area": 4190000
+   }
+  },
+  "quality_knobs": {
+   "knob": "none"
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "x-ai/grok-imagine-image-2.0",
+  "display_name": "xAI: Grok Imagine Image 2.0",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 3,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 3,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.04,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "1K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [
+    "1K",
+    "2K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium"
+   ]
+  }
+ },
+ {
+  "provider": "openrouter",
+  "model_id": "x-ai/grok-imagine-image-quality",
+  "display_name": "SpaceXAI: Grok Imagine Image Quality",
+  "task": "both",
+  "image_inputs": [
+   {
+    "name": "input_references",
+    "role": "content",
+    "max": 3,
+    "required": false,
+    "accepts_list": true
+   }
+  ],
+  "max_reference_images": 3,
+  "min_reference_images": 0,
+  "input_transport": [
+   "url",
+   "data_url"
+  ],
+  "output_formats": [],
+  "transparency": false,
+  "max_images_per_call": 1,
+  "seed": false,
+  "pricing": {
+   "unit": "image",
+   "price_usd": 0.05,
+   "resolution_prices": {}
+  },
+  "cost_source": "response",
+  "status": "ga",
+  "aspect_ratios": [
+   "1:1",
+   "16:9",
+   "9:16",
+   "4:3",
+   "3:4",
+   "3:2",
+   "2:3",
+   "2:1",
+   "1:2"
+  ],
+  "resolutions": [
+   "1K",
+   "2K"
+  ],
+  "size_spec": {
+   "modes": [
+    "tiers"
+   ],
+   "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4",
+    "3:2",
+    "2:3",
+    "2:1",
+    "1:2"
+   ],
+   "tiers": [
+    "1K",
+    "2K"
+   ]
+  },
+  "quality_knobs": {
+   "knob": "enum",
+   "values": [
+    "low",
+    "medium"
+   ]
+  }
+ }
+]

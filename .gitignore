@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+dist/
+node_modules/
+packages/engine/src/cenini_engine/mcp/ui/*.html
+packages/local/src/cenini_local/ui/*.html

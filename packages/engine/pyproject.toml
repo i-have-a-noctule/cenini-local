@@ -1,0 +1,37 @@
+[project]
+name = "cenini-engine"
+version = "0.0.1"
+description = "Cenini image generation engine: model catalog, prompt pipeline, image providers and MCP shell"
+license = "AGPL-3.0-only"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=1.60",
+    "httpx>=0.28.1",
+    "openai>=3.60.0",
+    "pillow>=13.0.0",
+    "pydantic>=2.14.1",
+    "structlog>=26.1.0",
+    "tenacity>=9.1.2",
+]
+
+[project.optional-dependencies]
+# The MCP server shell (cenini_engine.mcp); the hosted Lambdas without a server skip it.
+mcp = ["mcp>=2.4.0,<2.5"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cenini_engine"]
+artifacts = ["src/cenini_engine/mcp/ui/app.html"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+# The engine is open source and never reaches the hosted product: no cenini_core, no AWS SDK.
+[tool.ruff]
+extend = "../../pyproject.toml"
+
+[tool.ruff.lint.flake8-tidy-imports.banned-api]
+"cenini_core".msg = "cenini_engine is the open-source engine; it never imports the hosted core."
+"boto3".msg = "cenini_engine runs off AWS; keep AWS calls in cenini_core."
+"botocore".msg = "cenini_engine runs off AWS; keep AWS calls in cenini_core."
+"cenini_testkit".msg = "Production code never imports the test kit."

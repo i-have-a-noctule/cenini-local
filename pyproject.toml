@@ -1,0 +1,28 @@
+# The uv workspace root of the public cenini-local repository. scripts/export_local.sh copies it
+# there next to packages/engine, packages/local and packages/mcp-app. Edit it here, never there.
+[tool.uv.workspace]
+members = ["packages/engine", "packages/local"]
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.170.14",
+    "mypy>=2.4.0",
+    "pytest>=9.1.1",
+    "pytest-asyncio>=1.4.0",
+    "ruff>=0.17.1",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+strict = true
+explicit_package_bases = true
+mypy_path = ["packages/engine/src", "packages/local/src"]
+plugins = ["pydantic.mypy"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["packages"]
+addopts = "--import-mode=importlib"
+python_files = ["test_*.py"]

@@ -1,0 +1,2313 @@
+{
+  "method": {
+    "version": 2,
+    "weights": {
+      "price": 0.4,
+      "correctness": 0.3,
+      "arena": 0.2,
+      "speed": 0.1
+    },
+    "groups": [
+      "Improbable scenes",
+      "Count",
+      "Text",
+      "Spatial relations",
+      "Negation",
+      "Editing",
+      "Consistency",
+      "Photoreal",
+      "Illustration",
+      "Design"
+    ],
+    "reference": {
+      "aspect_ratio": "1:1",
+      "resolution": "1K",
+      "megapixels": 1.048576,
+      "quality": "medium",
+      "images": 1
+    },
+    "sources": {
+      "arena": {
+        "name": "Arena text-to-image (Overall)",
+        "url": "https://arena.ai/leaderboard/image/text-to-image",
+        "date": "2026-10-07",
+        "votes": 6604125
+      },
+      "openrouter": {
+        "name": "OpenRouter image benchmarks",
+        "url": "https://openrouter.ai/benchmarks/media/images",
+        "date": "2026-10-25",
+        "runs": 5089,
+        "scenarios": 36
+      }
+    },
+    "ranges": {
+      "price_usd": [
+        0.007,
+        0.21
+      ],
+      "duration_ms": [
+        1620,
+        66982
+      ],
+      "elo": [
+        1021,
+        1425
+      ],
+      "correctness": [
+        0.522,
+        0.852
+      ]
+    }
+  },
+  "models": [
+    {
+      "key": "gpt-image-2-5-flare",
+      "display_name": "GPT Image 2.5 Flare",
+      "score": 85,
+      "pillars": {
+        "price": 81,
+        "correctness": 100,
+        "arena": 93,
+        "speed": 43
+      },
+      "price_usd": 0.0135,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 13397,
+      "elo": 1398,
+      "elo_ci": 7,
+      "arena_rank": 2,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.736,
+        "Count": 0.917,
+        "Text": 0.833,
+        "Spatial relations": 0.727,
+        "Negation": 0.86,
+        "Editing": 0.648,
+        "Consistency": 0.905,
+        "Photoreal": 0.982,
+        "Illustration": 0.971,
+        "Design": 0.936
+      },
+      "capabilities": {
+        "transparency_providers": [
+          "openrouter",
+          "fal",
+          "replicate"
+        ],
+        "image_input_providers": [
+          "openrouter",
+          "replicate"
+        ],
+        "max_reference_images": 16
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "openai/gpt-image-2.5-flare"
+        },
+        {
+          "provider": "fal",
+          "model_id": "openai/gpt-image-2.5/flare/text-to-image"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "openai/gpt-image-2.5-flare"
+        }
+      ]
+    },
+    {
+      "key": "gpt-image-2-5-sunburst",
+      "display_name": "GPT Image 2.5 Sunburst",
+      "score": 85,
+      "pillars": {
+        "price": 81,
+        "correctness": 97,
+        "arena": 100,
+        "speed": 36
+      },
+      "price_usd": 0.0135,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 17364,
+      "elo": 1425,
+      "elo_ci": 7,
+      "arena_rank": 1,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.736,
+        "Count": 0.796,
+        "Text": 0.912,
+        "Spatial relations": 0.783,
+        "Negation": 0.804,
+        "Editing": 0.602,
+        "Consistency": 0.905,
+        "Photoreal": 0.982,
+        "Illustration": 0.952,
+        "Design": 0.936
+      },
+      "capabilities": {
+        "transparency_providers": [
+          "openrouter",
+          "fal",
+          "replicate"
+        ],
+        "image_input_providers": [
+          "openrouter",
+          "replicate"
+        ],
+        "max_reference_images": 16
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "openai/gpt-image-2.5-sunburst"
+        },
+        {
+          "provider": "fal",
+          "model_id": "openai/gpt-image-2.5/sunburst/text-to-image"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "openai/gpt-image-2.5-sunburst"
+        }
+      ]
+    },
+    {
+      "key": "gpt-image-2-medium",
+      "display_name": "GPT Image 2",
+      "score": 83,
+      "pillars": {
+        "price": 81,
+        "correctness": 98,
+        "arena": 90,
+        "speed": 31
+      },
+      "price_usd": 0.0135,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 20753,
+      "elo": 1383,
+      "elo_ci": 4,
+      "arena_rank": 3,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.736,
+        "Count": 0.917,
+        "Text": 0.833,
+        "Spatial relations": 0.783,
+        "Negation": 0.804,
+        "Editing": 0.636,
+        "Consistency": 0.905,
+        "Photoreal": 0.982,
+        "Illustration": 0.92,
+        "Design": 0.936
+      },
+      "capabilities": {
+        "transparency_providers": [
+          "fal",
+          "replicate"
+        ],
+        "image_input_providers": [
+          "openrouter",
+          "replicate"
+        ],
+        "max_reference_images": 16
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "openai/gpt-image-2"
+        },
+        {
+          "provider": "fal",
+          "model_id": "openai/gpt-image-2"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "openai/gpt-image-2"
+        }
+      ]
+    },
+    {
+      "key": "nano-banana-2-1",
+      "display_name": "Nano Banana 2.1",
+      "score": 68,
+      "pillars": {
+        "price": 52,
+        "correctness": 94,
+        "arena": 76,
+        "speed": 42
+      },
+      "price_usd": 0.0363,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 14171,
+      "elo": 1328,
+      "elo_ci": 9,
+      "arena_rank": 6,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.625,
+        "Count": 0.917,
+        "Text": 0.833,
+        "Spatial relations": 0.783,
+        "Negation": 0.804,
+        "Editing": 0.648,
+        "Consistency": 0.883,
+        "Photoreal": 0.954,
+        "Illustration": 0.92,
+        "Design": 0.936
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "google",
+          "openrouter",
+          "replicate"
+        ],
+        "max_reference_images": 14
+      },
+      "endpoints": [
+        {
+          "provider": "google",
+          "model_id": "gemini-nano-banana-2.1"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "google/gemini-nano-banana-2.1"
+        },
+        {
+          "provider": "fal",
+          "model_id": "google/nano-banana-2.1"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "google/nano-banana-2.1"
+        }
+      ]
+    },
+    {
+      "key": "recraft-v4-1-flash",
+      "display_name": "Recraft V4.1 Flash",
+      "score": 66,
+      "pillars": {
+        "price": 100,
+        "correctness": 39,
+        "arena": 19,
+        "speed": 100
+      },
+      "price_usd": 0.007,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 1620,
+      "elo": 1099,
+      "elo_ci": 9,
+      "arena_rank": 57,
+      "runs": 86,
+      "group_pass_rates": {
+        "Improbable scenes": 0.569,
+        "Count": 0.663,
+        "Text": 0.754,
+        "Spatial relations": 0.727,
+        "Negation": 0.693,
+        "Editing": 0.224,
+        "Consistency": 0.382,
+        "Photoreal": 0.954,
+        "Illustration": 0.699,
+        "Design": 0.845
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [],
+        "max_reference_images": 0
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "recraft/recraft-v4.1-flash"
+        },
+        {
+          "provider": "fal",
+          "model_id": "recraft/v4.1/flash/text-to-image"
+        }
+      ]
+    },
+    {
+      "key": "nano-banana-2-lite",
+      "display_name": "Nano Banana 2 Lite",
+      "score": 65,
+      "pillars": {
+        "price": 54,
+        "correctness": 79,
+        "arena": 57,
+        "speed": 80
+      },
+      "price_usd": 0.0336,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 3351,
+      "elo": 1250,
+      "elo_ci": 6,
+      "arena_rank": 15,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.569,
+        "Count": 0.687,
+        "Text": 0.873,
+        "Spatial relations": 0.783,
+        "Negation": 0.804,
+        "Editing": 0.566,
+        "Consistency": 0.84,
+        "Photoreal": 0.905,
+        "Illustration": 0.92,
+        "Design": 0.89
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "google",
+          "openrouter",
+          "replicate"
+        ],
+        "max_reference_images": 14
+      },
+      "endpoints": [
+        {
+          "provider": "google",
+          "model_id": "gemini-3.1-flash-lite-image"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "google/gemini-3.1-flash-lite-image"
+        },
+        {
+          "provider": "fal",
+          "model_id": "google/nano-banana-2-lite"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "google/nano-banana-2-lite"
+        }
+      ]
+    },
+    {
+      "key": "mai-image-2-6",
+      "display_name": "MAI-Image-2.6",
+      "score": 63,
+      "pillars": {
+        "price": 49,
+        "correctness": 82,
+        "arena": 77,
+        "speed": 27
+      },
+      "price_usd": 0.0392,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 24313,
+      "elo": 1332,
+      "elo_ci": 5,
+      "arena_rank": 5,
+      "runs": 85,
+      "group_pass_rates": {
+        "Improbable scenes": 0.514,
+        "Count": 0.82,
+        "Text": 0.833,
+        "Spatial relations": 0.783,
+        "Negation": 0.693,
+        "Editing": 0.648,
+        "Consistency": 0.905,
+        "Photoreal": 0.954,
+        "Illustration": 0.89,
+        "Design": 0.89
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 5
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "microsoft/mai-image-2.6"
+        }
+      ]
+    },
+    {
+      "key": "krea-2-turbo",
+      "display_name": "Krea 2 Turbo",
+      "score": 61,
+      "pillars": {
+        "price": 78,
+        "correctness": 72,
+        "arena": 23,
+        "speed": 42
+      },
+      "price_usd": 0.015,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 14033,
+      "elo": 1113,
+      "elo_ci": 4,
+      "arena_rank": 52,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.681,
+        "Count": 0.82,
+        "Text": 0.912,
+        "Spatial relations": 0.727,
+        "Negation": 0.804,
+        "Editing": 0.448,
+        "Consistency": 0.758,
+        "Photoreal": 0.856,
+        "Illustration": 0.777,
+        "Design": 0.8
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "krea/krea-2-medium-turbo"
+        }
+      ]
+    },
+    {
+      "key": "grok-imagine-image-2-0",
+      "display_name": "Grok Imagine Image 2.0",
+      "score": 57,
+      "pillars": {
+        "price": 37,
+        "correctness": 91,
+        "arena": 77,
+        "speed": 0
+      },
+      "price_usd": 0.06,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 66982,
+      "elo": 1334,
+      "elo_ci": 12,
+      "arena_rank": 4,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.625,
+        "Count": 0.796,
+        "Text": 0.912,
+        "Spatial relations": 0.783,
+        "Negation": 0.749,
+        "Editing": 0.648,
+        "Consistency": 0.84,
+        "Photoreal": 0.982,
+        "Illustration": 0.939,
+        "Design": 0.936
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 3
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "x-ai/grok-imagine-image-2.0"
+        }
+      ]
+    },
+    {
+      "key": "qwen-image-3-pro",
+      "display_name": "Qwen Image 3 Pro",
+      "score": 57,
+      "pillars": {
+        "price": 49,
+        "correctness": 86,
+        "arena": 58,
+        "speed": 4
+      },
+      "price_usd": 0.04,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 58475,
+      "elo": 1255,
+      "elo_ci": 6,
+      "arena_rank": 13,
+      "runs": 90,
+      "group_pass_rates": {
+        "Improbable scenes": 0.736,
+        "Count": 0.917,
+        "Text": 0.833,
+        "Spatial relations": 0.783,
+        "Negation": 0.86,
+        "Editing": 0.602,
+        "Consistency": 0.559,
+        "Photoreal": 0.961,
+        "Illustration": 0.857,
+        "Design": 0.936
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 3
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "qwen/qwen-image-3-pro"
+        }
+      ]
+    },
+    {
+      "key": "seedream-5-0-lite",
+      "display_name": "Seedream 5.0 Lite",
+      "score": 56,
+      "pillars": {
+        "price": 53,
+        "correctness": 91,
+        "arena": 29,
+        "speed": 19
+      },
+      "price_usd": 0.035,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 32938,
+      "elo": 1138,
+      "elo_ci": 3,
+      "arena_rank": 40,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.681,
+        "Count": 0.869,
+        "Text": 0.833,
+        "Spatial relations": 0.783,
+        "Negation": 0.804,
+        "Editing": 0.575,
+        "Consistency": 0.861,
+        "Photoreal": 0.954,
+        "Illustration": 0.952,
+        "Design": 0.89
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter",
+          "replicate"
+        ],
+        "max_reference_images": 14
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "bytedance-seed/seedream-5-0-lite"
+        },
+        {
+          "provider": "fal",
+          "model_id": "bytedance/seedream/v5/lite/text-to-image"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "bytedance/seedream-5-lite"
+        }
+      ]
+    },
+    {
+      "key": "nano-banana-2",
+      "display_name": "Nano Banana 2",
+      "score": 56,
+      "pillars": {
+        "price": 33,
+        "correctness": 87,
+        "arena": 60,
+        "speed": 49
+      },
+      "price_usd": 0.0672,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 10686,
+      "elo": 1262,
+      "elo_ci": 4,
+      "arena_rank": 11,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.625,
+        "Count": 0.917,
+        "Text": 0.715,
+        "Spatial relations": 0.783,
+        "Negation": 0.804,
+        "Editing": 0.648,
+        "Consistency": 0.84,
+        "Photoreal": 0.933,
+        "Illustration": 0.901,
+        "Design": 0.936
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "google",
+          "openrouter",
+          "replicate"
+        ],
+        "max_reference_images": 14
+      },
+      "endpoints": [
+        {
+          "provider": "google",
+          "model_id": "gemini-3.1-flash-image"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "google/gemini-3.1-flash-image"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "google/gemini-3.1-flash-image-preview"
+        },
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/nano-banana-2"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "google/nano-banana-2"
+        }
+      ]
+    },
+    {
+      "key": "mai-image-2-5",
+      "display_name": "MAI-Image-2.5",
+      "score": 55,
+      "pillars": {
+        "price": 43,
+        "correctness": 76,
+        "arena": 58,
+        "speed": 30
+      },
+      "price_usd": 0.0484,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 22302,
+      "elo": 1254,
+      "elo_ci": 4,
+      "arena_rank": 14,
+      "runs": 85,
+      "group_pass_rates": {
+        "Improbable scenes": 0.681,
+        "Count": 0.893,
+        "Text": 0.794,
+        "Spatial relations": 0.561,
+        "Negation": 0.693,
+        "Editing": 0.557,
+        "Consistency": 0.84,
+        "Photoreal": 0.961,
+        "Illustration": 0.856,
+        "Design": 0.89
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "microsoft/mai-image-2.5"
+        }
+      ]
+    },
+    {
+      "key": "flux-2-pro",
+      "display_name": "FLUX.2 [pro]",
+      "score": 55,
+      "pillars": {
+        "price": 57,
+        "correctness": 66,
+        "arena": 33,
+        "speed": 52
+      },
+      "price_usd": 0.03,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 9622,
+      "elo": 1153,
+      "elo_ci": 3,
+      "arena_rank": 32,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.569,
+        "Count": 0.663,
+        "Text": 0.675,
+        "Spatial relations": 0.672,
+        "Negation": 0.749,
+        "Editing": 0.557,
+        "Consistency": 0.818,
+        "Photoreal": 0.87,
+        "Illustration": 0.895,
+        "Design": 0.936
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter",
+          "replicate"
+        ],
+        "max_reference_images": 8
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "black-forest-labs/flux.2-pro"
+        },
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/flux-2-pro"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "black-forest-labs/flux-2-pro"
+        }
+      ]
+    },
+    {
+      "key": "flux-2-klein-4b",
+      "display_name": "FLUX.2 [klein] 4B",
+      "score": 53,
+      "pillars": {
+        "price": 80,
+        "correctness": 41,
+        "arena": 2,
+        "speed": 80
+      },
+      "price_usd": 0.014,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 3433,
+      "elo": 1030,
+      "elo_ci": 3,
+      "arena_rank": 70,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.569,
+        "Count": 0.59,
+        "Text": 0.636,
+        "Spatial relations": 0.672,
+        "Negation": 0.693,
+        "Editing": 0.493,
+        "Consistency": 0.796,
+        "Photoreal": 0.814,
+        "Illustration": 0.703,
+        "Design": 0.618
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter",
+          "replicate"
+        ],
+        "max_reference_images": 5
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "black-forest-labs/flux.2-klein-4b"
+        },
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/flux-2/klein/4b"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "black-forest-labs/flux-2-klein-4b"
+        }
+      ]
+    },
+    {
+      "key": "krea-2-medium",
+      "display_name": "Krea 2 Medium",
+      "score": 52,
+      "pillars": {
+        "price": 57,
+        "correctness": 69,
+        "arena": 25,
+        "speed": 35
+      },
+      "price_usd": 0.03,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 18538,
+      "elo": 1124,
+      "elo_ci": 4,
+      "arena_rank": 45,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.681,
+        "Count": 0.711,
+        "Text": 0.912,
+        "Spatial relations": 0.783,
+        "Negation": 0.693,
+        "Editing": 0.393,
+        "Consistency": 0.714,
+        "Photoreal": 0.912,
+        "Illustration": 0.838,
+        "Design": 0.845
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "krea/krea-2-medium"
+        }
+      ]
+    },
+    {
+      "key": "nano-banana",
+      "display_name": "Nano Banana",
+      "score": 49,
+      "pillars": {
+        "price": 50,
+        "correctness": 54,
+        "arena": 32,
+        "speed": 62
+      },
+      "price_usd": 0.0387,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 6587,
+      "elo": 1150,
+      "elo_ci": 2,
+      "arena_rank": 34,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.625,
+        "Count": 0.639,
+        "Text": 0.636,
+        "Spatial relations": 0.672,
+        "Negation": 0.804,
+        "Editing": 0.342,
+        "Consistency": 0.736,
+        "Photoreal": 0.87,
+        "Illustration": 0.933,
+        "Design": 0.754
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter",
+          "replicate"
+        ],
+        "max_reference_images": 3
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "google/gemini-2.5-flash-image"
+        },
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/nano-banana"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "google/nano-banana"
+        }
+      ]
+    },
+    {
+      "key": "seedream-4-5",
+      "display_name": "Seedream 4.5",
+      "score": 48,
+      "pillars": {
+        "price": 49,
+        "correctness": 57,
+        "arena": 32,
+        "speed": 53
+      },
+      "price_usd": 0.04,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 9242,
+      "elo": 1149,
+      "elo_ci": 3,
+      "arena_rank": 36,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.569,
+        "Count": 0.766,
+        "Text": 0.833,
+        "Spatial relations": 0.672,
+        "Negation": 0.693,
+        "Editing": 0.393,
+        "Consistency": 0.758,
+        "Photoreal": 0.87,
+        "Illustration": 0.805,
+        "Design": 0.754
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter",
+          "replicate"
+        ],
+        "max_reference_images": 14
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "bytedance-seed/seedream-4.5"
+        },
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/bytedance/seedream/v4.5/text-to-image"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "bytedance/seedream-4.5"
+        }
+      ]
+    },
+    {
+      "key": "seedream-5-0-pro",
+      "display_name": "Seedream 5.0 Pro",
+      "score": 47,
+      "pillars": {
+        "price": 25,
+        "correctness": 84,
+        "arena": 58,
+        "speed": 0
+      },
+      "price_usd": 0.09,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 66051,
+      "elo": 1255,
+      "elo_ci": 4,
+      "arena_rank": 12,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.514,
+        "Count": 0.917,
+        "Text": 0.833,
+        "Spatial relations": 0.783,
+        "Negation": 0.693,
+        "Editing": 0.602,
+        "Consistency": 0.861,
+        "Photoreal": 0.982,
+        "Illustration": 0.876,
+        "Design": 0.936
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter",
+          "replicate"
+        ],
+        "max_reference_images": 14
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "bytedance-seed/seedream-5-0-pro"
+        },
+        {
+          "provider": "fal",
+          "model_id": "bytedance/seedream/v5/pro/text-to-image"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "bytedance/seedream-5-pro"
+        }
+      ]
+    },
+    {
+      "key": "flux-2-flex",
+      "display_name": "FLUX.2 [flex]",
+      "score": 47,
+      "pillars": {
+        "price": 42,
+        "correctness": 61,
+        "arena": 34,
+        "speed": 49
+      },
+      "price_usd": 0.05,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 10858,
+      "elo": 1157,
+      "elo_ci": 3,
+      "arena_rank": 30,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.569,
+        "Count": 0.687,
+        "Text": 0.715,
+        "Spatial relations": 0.727,
+        "Negation": 0.693,
+        "Editing": 0.511,
+        "Consistency": 0.752,
+        "Photoreal": 0.821,
+        "Illustration": 0.9,
+        "Design": 0.845
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter",
+          "replicate"
+        ],
+        "max_reference_images": 10
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "black-forest-labs/flux.2-flex"
+        },
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/flux-2-flex"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "black-forest-labs/flux-2-flex"
+        }
+      ]
+    },
+    {
+      "key": "flux-2-max",
+      "display_name": "FLUX.2 [max]",
+      "score": 46,
+      "pillars": {
+        "price": 32,
+        "correctness": 75,
+        "arena": 35,
+        "speed": 32
+      },
+      "price_usd": 0.07,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 20702,
+      "elo": 1162,
+      "elo_ci": 3,
+      "arena_rank": 29,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.681,
+        "Count": 0.639,
+        "Text": 0.833,
+        "Spatial relations": 0.727,
+        "Negation": 0.804,
+        "Editing": 0.602,
+        "Consistency": 0.714,
+        "Photoreal": 0.905,
+        "Illustration": 0.89,
+        "Design": 0.89
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter",
+          "replicate"
+        ],
+        "max_reference_images": 8
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "black-forest-labs/flux.2-max"
+        },
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/flux-2-max"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "black-forest-labs/flux-2-max"
+        }
+      ]
+    },
+    {
+      "key": "gpt-image-1-mini",
+      "display_name": "GPT Image 1 Mini",
+      "score": 46,
+      "pillars": {
+        "price": 54,
+        "correctness": 58,
+        "arena": 22,
+        "speed": 22
+      },
+      "price_usd": 0.0334,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 29639,
+      "elo": 1110,
+      "elo_ci": 3,
+      "arena_rank": 54,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.569,
+        "Count": 0.844,
+        "Text": 0.833,
+        "Spatial relations": 0.561,
+        "Negation": 0.749,
+        "Editing": 0.393,
+        "Consistency": 0.714,
+        "Photoreal": 0.87,
+        "Illustration": 0.857,
+        "Design": 0.754
+      },
+      "capabilities": {
+        "transparency_providers": [
+          "openrouter",
+          "fal",
+          "replicate"
+        ],
+        "image_input_providers": [
+          "openrouter",
+          "replicate"
+        ],
+        "max_reference_images": 16
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "openai/gpt-image-1-mini"
+        },
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/gpt-image-1-mini"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "openai/gpt-image-1-mini"
+        }
+      ]
+    },
+    {
+      "key": "nano-banana-pro",
+      "display_name": "Nano Banana Pro",
+      "score": 45,
+      "pillars": {
+        "price": 13,
+        "correctness": 85,
+        "arena": 53,
+        "speed": 34
+      },
+      "price_usd": 0.1345,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 18551,
+      "elo": 1234,
+      "elo_ci": 5,
+      "arena_rank": 18,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.569,
+        "Count": 0.814,
+        "Text": 0.873,
+        "Spatial relations": 0.783,
+        "Negation": 0.693,
+        "Editing": 0.648,
+        "Consistency": 0.905,
+        "Photoreal": 0.954,
+        "Illustration": 0.952,
+        "Design": 0.845
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "google",
+          "openrouter",
+          "replicate"
+        ],
+        "max_reference_images": 14
+      },
+      "endpoints": [
+        {
+          "provider": "google",
+          "model_id": "gemini-3-pro-image"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "google/gemini-3-pro-image"
+        },
+        {
+          "provider": "openrouter",
+          "model_id": "google/gemini-3-pro-image-preview"
+        },
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/nano-banana-pro"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "google/nano-banana-pro"
+        }
+      ]
+    },
+    {
+      "key": "recraft-v4",
+      "display_name": "Recraft V4",
+      "score": 43,
+      "pillars": {
+        "price": 49,
+        "correctness": 45,
+        "arena": 23,
+        "speed": 52
+      },
+      "price_usd": 0.04,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 9839,
+      "elo": 1115,
+      "elo_ci": 3,
+      "arena_rank": 50,
+      "runs": 90,
+      "group_pass_rates": {
+        "Improbable scenes": 0.569,
+        "Count": 0.711,
+        "Text": 0.754,
+        "Spatial relations": 0.616,
+        "Negation": 0.693,
+        "Editing": 0.224,
+        "Consistency": 0.5,
+        "Photoreal": 0.982,
+        "Illustration": 0.85,
+        "Design": 0.8
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "recraft/recraft-v4"
+        },
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/recraft/v4/text-to-image"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "recraft-ai/recraft-v4"
+        }
+      ]
+    },
+    {
+      "key": "krea-2-large",
+      "display_name": "Krea 2 Large",
+      "score": 41,
+      "pillars": {
+        "price": 37,
+        "correctness": 65,
+        "arena": 23,
+        "speed": 19
+      },
+      "price_usd": 0.06,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 32492,
+      "elo": 1112,
+      "elo_ci": 4,
+      "arena_rank": 53,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.569,
+        "Count": 0.82,
+        "Text": 0.833,
+        "Spatial relations": 0.727,
+        "Negation": 0.693,
+        "Editing": 0.33,
+        "Consistency": 0.758,
+        "Photoreal": 0.891,
+        "Illustration": 0.803,
+        "Design": 0.936
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "krea/krea-2-large"
+        }
+      ]
+    },
+    {
+      "key": "gpt-image-1",
+      "display_name": "GPT Image 1",
+      "score": 30,
+      "pillars": {
+        "price": 7,
+        "correctness": 70,
+        "arena": 24,
+        "speed": 18
+      },
+      "price_usd": 0.1667,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 34882,
+      "elo": 1116,
+      "elo_ci": 3,
+      "arena_rank": 49,
+      "runs": 93,
+      "group_pass_rates": {
+        "Improbable scenes": 0.625,
+        "Count": 0.796,
+        "Text": 0.833,
+        "Spatial relations": 0.616,
+        "Negation": 0.804,
+        "Editing": 0.484,
+        "Consistency": 0.736,
+        "Photoreal": 0.933,
+        "Illustration": 0.939,
+        "Design": 0.754
+      },
+      "capabilities": {
+        "transparency_providers": [
+          "openrouter",
+          "fal",
+          "replicate"
+        ],
+        "image_input_providers": [
+          "openrouter",
+          "replicate"
+        ],
+        "max_reference_images": 16
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "openai/gpt-image-1"
+        },
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/gpt-image-1/text-to-image"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "openai/gpt-image-1"
+        }
+      ]
+    },
+    {
+      "key": "recraft-v4-1-pro",
+      "display_name": "Recraft V4.1 Pro",
+      "score": 27,
+      "pillars": {
+        "price": 0,
+        "correctness": 56,
+        "arena": 28,
+        "speed": 44
+      },
+      "price_usd": 0.21,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 12900,
+      "elo": 1133,
+      "elo_ci": 10,
+      "arena_rank": 42,
+      "runs": 90,
+      "group_pass_rates": {
+        "Improbable scenes": 0.569,
+        "Count": 0.663,
+        "Text": 0.912,
+        "Spatial relations": 0.727,
+        "Negation": 0.693,
+        "Editing": 0.224,
+        "Consistency": 0.5,
+        "Photoreal": 0.982,
+        "Illustration": 0.888,
+        "Design": 0.89
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "recraft/recraft-v4.1-pro"
+        },
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/recraft/v4.1/pro/text-to-image"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "recraft-ai/recraft-v4.1-pro"
+        }
+      ]
+    },
+    {
+      "key": "recraft-v4-1-utility-pro",
+      "display_name": "Recraft V4.1 Utility Pro",
+      "score": 27,
+      "pillars": {
+        "price": 0,
+        "correctness": 53,
+        "arena": 37,
+        "speed": 41
+      },
+      "price_usd": 0.21,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 14817,
+      "elo": 1169,
+      "elo_ci": 11,
+      "arena_rank": 26,
+      "runs": 90,
+      "group_pass_rates": {
+        "Improbable scenes": 0.569,
+        "Count": 0.687,
+        "Text": 0.912,
+        "Spatial relations": 0.727,
+        "Negation": 0.693,
+        "Editing": 0.224,
+        "Consistency": 0.5,
+        "Photoreal": 0.954,
+        "Illustration": 0.907,
+        "Design": 0.8
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "recraft/recraft-v4.1-utility-pro"
+        },
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/recraft/v4.1/utility/pro/text-to-image"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "recraft-ai/recraft-v4.1-utility-pro"
+        }
+      ]
+    },
+    {
+      "key": "recraft-v3",
+      "display_name": "Recraft V3",
+      "score": 27,
+      "pillars": {
+        "price": 49,
+        "correctness": 0,
+        "arena": 0,
+        "speed": 77
+      },
+      "price_usd": 0.04,
+      "price_source": "openrouter_measured",
+      "median_duration_ms": 3844,
+      "elo": 1021,
+      "elo_ci": 4,
+      "arena_rank": 72,
+      "runs": 90,
+      "group_pass_rates": {
+        "Improbable scenes": 0.514,
+        "Count": 0.445,
+        "Text": 0.596,
+        "Spatial relations": 0.561,
+        "Negation": 0.638,
+        "Editing": 0.224,
+        "Consistency": 0.559,
+        "Photoreal": 0.597,
+        "Illustration": 0.558,
+        "Design": 0.527
+      },
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "recraft/recraft-v3"
+        },
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/recraft/v3/text-to-image"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "recraft-ai/recraft-v3"
+        }
+      ]
+    }
+  ],
+  "unranked": [
+    {
+      "key": "gpt-image-1-5-high-fidelity",
+      "display_name": "GPT Image 1.5",
+      "reason": "no_benchmark",
+      "capabilities": {
+        "transparency_providers": [
+          "fal",
+          "replicate"
+        ],
+        "image_input_providers": [
+          "replicate"
+        ],
+        "max_reference_images": 16
+      },
+      "endpoints": [
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/gpt-image-1.5"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "openai/gpt-image-1.5"
+        }
+      ]
+    },
+    {
+      "key": "ideogram-4-0-quality",
+      "display_name": "Ideogram 4.0 Quality",
+      "reason": "no_benchmark",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [],
+        "max_reference_images": 0
+      },
+      "endpoints": [
+        {
+          "provider": "replicate",
+          "model_id": "ideogram-ai/ideogram-v4-quality"
+        }
+      ]
+    },
+    {
+      "key": "qwen-image-2-0-pro",
+      "display_name": "Qwen Image 2 Pro",
+      "reason": "no_benchmark",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "replicate"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "replicate",
+          "model_id": "qwen/qwen-image-2-pro"
+        }
+      ]
+    },
+    {
+      "key": "imagen-4-ultra",
+      "display_name": "Imagen 4 Ultra",
+      "reason": "no_benchmark",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [],
+        "max_reference_images": 0
+      },
+      "endpoints": [
+        {
+          "provider": "replicate",
+          "model_id": "google/imagen-4-ultra"
+        }
+      ]
+    },
+    {
+      "key": "flux-2-dev",
+      "display_name": "FLUX.2 [dev]",
+      "reason": "no_benchmark",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "replicate"
+        ],
+        "max_reference_images": 5
+      },
+      "endpoints": [
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/flux-2"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "black-forest-labs/flux-2-dev"
+        }
+      ]
+    },
+    {
+      "key": "imagen-4",
+      "display_name": "Imagen 4",
+      "reason": "no_benchmark",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [],
+        "max_reference_images": 0
+      },
+      "endpoints": [
+        {
+          "provider": "replicate",
+          "model_id": "google/imagen-4"
+        }
+      ]
+    },
+    {
+      "key": "qwen-image-2512",
+      "display_name": "Qwen Image 2512",
+      "reason": "no_benchmark",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "replicate"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/qwen-image-2512"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "qwen/qwen-image-2512"
+        }
+      ]
+    },
+    {
+      "key": "seedream-4-0",
+      "display_name": "Seedream 4.0",
+      "reason": "no_benchmark",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "replicate"
+        ],
+        "max_reference_images": 10
+      },
+      "endpoints": [
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/bytedance/seedream/v4/text-to-image"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "bytedance/seedream-4"
+        }
+      ]
+    },
+    {
+      "key": "flux-1-kontext-max",
+      "display_name": "FLUX.1 Kontext [max]",
+      "reason": "no_benchmark",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "replicate"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/flux-pro/kontext/max/text-to-image"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "black-forest-labs/flux-kontext-max"
+        }
+      ]
+    },
+    {
+      "key": "flux-2-klein-9b",
+      "display_name": "FLUX.2 [klein] 9B",
+      "reason": "no_benchmark",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "replicate"
+        ],
+        "max_reference_images": 5
+      },
+      "endpoints": [
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/flux-2/klein/9b"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "black-forest-labs/flux-2-klein-9b"
+        }
+      ]
+    },
+    {
+      "key": "flux-1-kontext-pro",
+      "display_name": "FLUX.1 Kontext [pro]",
+      "reason": "no_benchmark",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "replicate"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/flux-pro/kontext/text-to-image"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "black-forest-labs/flux-kontext-pro"
+        }
+      ]
+    },
+    {
+      "key": "qwen-image",
+      "display_name": "Qwen Image",
+      "reason": "no_benchmark",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "replicate"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/qwen-image"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "qwen/qwen-image"
+        }
+      ]
+    },
+    {
+      "key": "ideogram-3-0-quality",
+      "display_name": "Ideogram 3.0 Quality",
+      "reason": "no_benchmark",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "replicate"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "replicate",
+          "model_id": "ideogram-ai/ideogram-v3-quality"
+        }
+      ]
+    },
+    {
+      "key": "luma-photon",
+      "display_name": "Luma Photon",
+      "reason": "no_benchmark",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "replicate"
+        ],
+        "max_reference_images": 3
+      },
+      "endpoints": [
+        {
+          "provider": "replicate",
+          "model_id": "luma/photon"
+        }
+      ]
+    },
+    {
+      "key": "flux-1-1-pro",
+      "display_name": "FLUX1.1 [pro]",
+      "reason": "no_benchmark",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "replicate"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/flux-pro/v1.1"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "black-forest-labs/flux-1.1-pro"
+        }
+      ]
+    },
+    {
+      "key": "flux-1-dev",
+      "display_name": "FLUX.1 [dev]",
+      "reason": "no_benchmark",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "replicate"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "fal",
+          "model_id": "fal-ai/flux/dev"
+        },
+        {
+          "provider": "replicate",
+          "model_id": "black-forest-labs/flux-dev"
+        }
+      ]
+    },
+    {
+      "key": "flux-3-image",
+      "display_name": "FLUX 3 Image",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 10
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "black-forest-labs/flux-3-image"
+        }
+      ]
+    },
+    {
+      "key": "flux-3-image-klein",
+      "display_name": "FLUX 3 Image Klein",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 10
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "black-forest-labs/flux-3-image-klein"
+        }
+      ]
+    },
+    {
+      "key": "seedream-5-0-flash",
+      "display_name": "Seedream 5.0 Flash",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 14
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "bytedance-seed/seedream-5-0-flash"
+        }
+      ]
+    },
+    {
+      "key": "mai-image-2-5-pro",
+      "display_name": "MAI-Image-2.5 Pro",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "microsoft/mai-image-2.5-pro"
+        }
+      ]
+    },
+    {
+      "key": "mai-image-2-6-flash",
+      "display_name": "MAI-Image-2.6 Flash",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 5
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "microsoft/mai-image-2.6-flash"
+        }
+      ]
+    },
+    {
+      "key": "gpt-5-image",
+      "display_name": "GPT-5 Image",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [
+          "openrouter"
+        ],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 16
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "openai/gpt-5-image"
+        }
+      ]
+    },
+    {
+      "key": "gpt-5-image-mini",
+      "display_name": "GPT-5 Image Mini",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [
+          "openrouter"
+        ],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 16
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "openai/gpt-5-image-mini"
+        }
+      ]
+    },
+    {
+      "key": "gpt-5-4-image-2",
+      "display_name": "GPT-5.4 Image 2",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 16
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "openai/gpt-5.4-image-2"
+        }
+      ]
+    },
+    {
+      "key": "qwen-image-2-1-pro",
+      "display_name": "Qwen Image 2.1 Pro",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 4
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "qwen/qwen-image-2.1-pro"
+        }
+      ]
+    },
+    {
+      "key": "qwen-image-2-1-turbo",
+      "display_name": "Qwen Image 2.1 Turbo",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 4
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "qwen/qwen-image-2.1-turbo"
+        }
+      ]
+    },
+    {
+      "key": "qwen-image-3",
+      "display_name": "Qwen Image 3",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 3
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "qwen/qwen-image-3"
+        }
+      ]
+    },
+    {
+      "key": "recraft-v4-pro",
+      "display_name": "Recraft V4 Pro",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "recraft/recraft-v4-pro"
+        }
+      ]
+    },
+    {
+      "key": "recraft-v4-pro-vector",
+      "display_name": "Recraft V4 Pro Vector",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "recraft/recraft-v4-pro-vector"
+        }
+      ]
+    },
+    {
+      "key": "recraft-v4-vector",
+      "display_name": "Recraft V4 Vector",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "recraft/recraft-v4-vector"
+        }
+      ]
+    },
+    {
+      "key": "recraft-v4-1",
+      "display_name": "Recraft V4.1",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "recraft/recraft-v4.1"
+        }
+      ]
+    },
+    {
+      "key": "recraft-v4-1-pro-vector",
+      "display_name": "Recraft V4.1 Pro Vector",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "recraft/recraft-v4.1-pro-vector"
+        }
+      ]
+    },
+    {
+      "key": "recraft-v4-1-utility",
+      "display_name": "Recraft V4.1 Utility",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "recraft/recraft-v4.1-utility"
+        }
+      ]
+    },
+    {
+      "key": "recraft-v4-1-vector",
+      "display_name": "Recraft V4.1 Vector",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 1
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "recraft/recraft-v4.1-vector"
+        }
+      ]
+    },
+    {
+      "key": "riverflow-v2-fast",
+      "display_name": "Riverflow V2 Fast",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 4
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "sourceful/riverflow-v2-fast"
+        }
+      ]
+    },
+    {
+      "key": "riverflow-v2-pro",
+      "display_name": "Riverflow V2 Pro",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 10
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "sourceful/riverflow-v2-pro"
+        }
+      ]
+    },
+    {
+      "key": "riverflow-v2-5-fast",
+      "display_name": "Riverflow V2.5 Fast",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [
+          "openrouter"
+        ],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 4
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "sourceful/riverflow-v2.5-fast"
+        }
+      ]
+    },
+    {
+      "key": "riverflow-v2-5-pro",
+      "display_name": "Riverflow V2.5 Pro",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [
+          "openrouter"
+        ],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 10
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "sourceful/riverflow-v2.5-pro"
+        }
+      ]
+    },
+    {
+      "key": "hy-image-v3-5-preview",
+      "display_name": "Hy Image 3.5 Preview",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 20
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "tencent/hy-image-v3.5-preview"
+        }
+      ]
+    },
+    {
+      "key": "grok-imagine-image-quality",
+      "display_name": "Grok Imagine Image Quality",
+      "reason": "no_arena",
+      "capabilities": {
+        "transparency_providers": [],
+        "image_input_providers": [
+          "openrouter"
+        ],
+        "max_reference_images": 3
+      },
+      "endpoints": [
+        {
+          "provider": "openrouter",
+          "model_id": "x-ai/grok-imagine-image-quality"
+        }
+      ]
+    }
+  ]
+}
